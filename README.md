@@ -1,17 +1,48 @@
 # AGIL
 
-Human–AI research system for semantic depth, holistic reasoning and verifiable discovery.
+**Human–AI research system for semantic depth, holistic reasoning and verifiable discovery.**
 
-AGIL is an open research project exploring whether a shared structural language and disciplined holistic analysis can improve the ability of a human–AI collaboration to solve narrow problems.
+> **Главное:** AGIL исследует, помогает ли общий структурный язык и целостный анализ решать узкие задачи лучше при одинаковых ресурсах. Преимущество пока не установлено.
 
-## Current state
+## Research at a glance
+
+```mermaid
+flowchart TD
+ A[Intent / Намерение] --> B[Map problem / Анализ целого]
+ B --> C[Isolate a narrow question]
+ C --> D[Semantic reconstruction]
+ D --> E[Competing hypotheses]
+ E --> F[Counterexamples and matched tests]
+ F --> G{Evidence sufficient?}
+ G -->|No, revise| C
+ G -->|Budget exhausted| H[Inconclusive]
+ G -->|Yes| I[Scoped result and limitations]
+```
+
+## Explore at your depth
+
+| Route | What you will find |
+|---|---|
+| [Foundation](CORE/FOUNDATION.md) | Principles, research cycle, governance |
+| [Semantic core](LANGUAGE/SEMANTIC_CORE.md) | Operational vocabulary and first comparative hypothesis |
+| [CAV — illustrated research proposal](RESEARCH/CAV.md) | Shared error sources, adaptive verification, mathematical rule and candidate experiment |
+
+## Evidence status
+
+| Component | Status |
+|---|---|
+| Foundation | Proposed method |
+| Semantic vocabulary | Working definitions |
+| Comparative advantage | Untested hypothesis |
+| CAV | Candidate design; not validated |
+
 Genesis, 26 November 2026. One human collaborator and ChatGPT; no additional agents. The project has a proposed method and vocabulary, not a validated autonomous research engine. No claim of AGI, consciousness or superiority.
-
-## Start here
-- [Foundation](CORE/FOUNDATION.md): principles, research cycle and evidence discipline.
-- [Semantic core](LANGUAGE/SEMANTIC_CORE.md): operational vocabulary, failure modes and first comparative hypothesis.
 
 ## Next milestone
 Design a blinded, budget-matched comparison of ordinary reasoning, holistic reasoning and semantic-core-assisted reasoning, including a generic checklist control. Publish methods, limitations and negative results.
 
 Research materials are developed with AI assistance. Public research transparency does not imply disclosure of private conversations or confidential data.
+
+## Documentation standard
+
+Begin with a short plain-language summary. Use Mermaid diagrams for dependencies and processes, tables for comparisons, and explicit mathematical definitions where needed. Separate hypotheses, derivations, tests and independently reproduced results. Link code and data when available; never depict proposed outcomes as measured results. Preserve limitations and negative results. Keep English technical terms alongside Russian explanations where helpful.
