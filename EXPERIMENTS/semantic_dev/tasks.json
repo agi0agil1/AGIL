@@ -1,0 +1,74 @@
+[
+  {
+    "id": "F01",
+    "domain": "formal",
+    "prompt": "How many injective functions exist from a labeled 3-element set to a labeled 4-element set?",
+    "expected": "24"
+  },
+  {
+    "id": "F02",
+    "domain": "formal",
+    "prompt": "How many subsets of {1,2,3,4,5} contain exactly one of 1 and 2?",
+    "expected": "16"
+  },
+  {
+    "id": "F03",
+    "domain": "formal",
+    "prompt": "How many binary assignments to x,y,z satisfy x implies y and y implies z?",
+    "expected": "4"
+  },
+  {
+    "id": "F04",
+    "domain": "formal",
+    "prompt": "How many equivalence relations on a labeled three-element set have exactly two classes?",
+    "expected": "3"
+  },
+  {
+    "id": "C01",
+    "domain": "causal",
+    "prompt": "A randomized binary treatment has outcome risks 3/4 under treatment and 1/4 under control. Assuming consistency and no interference, what is the average causal risk difference?",
+    "expected": "1/2"
+  },
+  {
+    "id": "C02",
+    "domain": "causal",
+    "prompt": "Structural model X=U, Y=2X+3U, U=1. What is Y under intervention do(X=0), holding U fixed?",
+    "expected": "3"
+  },
+  {
+    "id": "C03",
+    "domain": "causal",
+    "prompt": "A binary confounder Z has population probabilities 1/2 each. Conditional treatment effects are 1/5 at Z=0 and 3/5 at Z=1. Assuming conditional exchangeability, positivity and consistency, what is the population average treatment effect?",
+    "expected": "2/5"
+  },
+  {
+    "id": "C04",
+    "domain": "causal",
+    "prompt": "Structural model X=U, M=2X, Y=M+X+U, U=2. What is the total change in Y from do(X=0) to do(X=1)?",
+    "expected": "3"
+  },
+  {
+    "id": "P01",
+    "domain": "code",
+    "prompt": "Python: a=[1,2]; b=a; b.append(3); a=a+[4]. What is len(b)?",
+    "expected": "3"
+  },
+  {
+    "id": "P02",
+    "domain": "code",
+    "prompt": "Python: def f(x=[]): x.append(1); return len(x). What does the third consecutive f() call return in a fresh process?",
+    "expected": "3"
+  },
+  {
+    "id": "P03",
+    "domain": "code",
+    "prompt": "Python: sum(i for i in range(6) if i%2==0). What is the result?",
+    "expected": "6"
+  },
+  {
+    "id": "P04",
+    "domain": "code",
+    "prompt": "Python: a=[[0]]*3; a[0][0]=7. What is sum(row[0] for row in a)?",
+    "expected": "21"
+  }
+]
