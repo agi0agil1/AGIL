@@ -25,6 +25,7 @@ flowchart TD
 |---|---|
 | [Foundation](CORE/FOUNDATION.md) | Principles, research cycle, governance |
 | [Semantic core](LANGUAGE/SEMANTIC_CORE.md) | Operational vocabulary and first comparative hypothesis |
+| [Semantic pilot protocol](RESEARCH/SEMANTIC_PILOT.md) | Matched comparison, scoring and decision rules |
 | [CAV — illustrated research proposal](RESEARCH/CAV.md) | Shared error sources, adaptive verification, mathematical rule and candidate experiment |
 
 ## Evidence status
@@ -39,7 +40,7 @@ flowchart TD
 Genesis, 26 November 2026. One human collaborator and ChatGPT; no additional agents. The project has a proposed method and vocabulary, not a validated autonomous research engine. No claim of AGI, consciousness or superiority.
 
 ## Next milestone
-Design a blinded, budget-matched comparison of ordinary reasoning, holistic reasoning and semantic-core-assisted reasoning, including a generic checklist control. Publish methods, limitations and negative results.
+Draft protocol published. Next: construct development tasks and executable checkers, then freeze prompts and evaluation before held-out testing. Publish methods, limitations and negative results.
 
 Research materials are developed with AI assistance. Public research transparency does not imply disclosure of private conversations or confidential data.
 
