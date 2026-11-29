@@ -1,0 +1,38 @@
+[
+  {
+    "rate": 0.01,
+    "full": 10000,
+    "scan": 1094,
+    "scan_checks": 28000,
+    "index": 1094,
+    "edge_visits": 1142,
+    "queue_pushes": 1094
+  },
+  {
+    "rate": 0.05,
+    "full": 10000,
+    "scan": 3898,
+    "scan_checks": 28000,
+    "index": 3898,
+    "edge_visits": 4345,
+    "queue_pushes": 3898
+  },
+  {
+    "rate": 0.2,
+    "full": 10000,
+    "scan": 7834,
+    "scan_checks": 28000,
+    "index": 7834,
+    "edge_visits": 10759,
+    "queue_pushes": 7834
+  },
+  {
+    "rate": 0.5,
+    "full": 10000,
+    "scan": 9310,
+    "scan_checks": 28000,
+    "index": 9310,
+    "edge_visits": 14344,
+    "queue_pushes": 9310
+  }
+]
