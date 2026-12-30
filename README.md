@@ -27,6 +27,7 @@ flowchart TD
 | [Semantic core](LANGUAGE/SEMANTIC_CORE.md) | Operational vocabulary and first comparative hypothesis |
 | [Semantic pilot protocol](RESEARCH/SEMANTIC_PILOT.md) | Matched comparison, scoring and decision rules |
 | [CAV — illustrated research proposal](RESEARCH/CAV.md) | Shared error sources, adaptive verification, mathematical rule and candidate experiment |
+| [Непоглощающая граница агента](RESEARCH/NON_ABSORPTIVE_BOUNDARIES.md) | Самостоятельность выбора, 4096 таблиц, код и планы проверок |
 
 ## Evidence status
 
@@ -36,6 +37,7 @@ flowchart TD
 | Semantic vocabulary | Working definitions |
 | Comparative advantage | Untested hypothesis |
 | CAV | Candidate design; not validated |
+| Non-absorptive boundaries | Finite model enumerated. Agent architecture untested. |
 
 Genesis, 26 November 2026. One human collaborator and ChatGPT; no additional agents. The project has a proposed method and vocabulary, not a validated autonomous research engine. No claim of AGI, consciousness or superiority.
 
